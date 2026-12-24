@@ -9,7 +9,11 @@ An interactive Power BI dashboard designed to analyze retail sales, regional per
 
 Watch the dashboard demonstration to explore its interactive features, including dynamic filters, field parameters, custom tooltips, regional drill-through, page navigation, and shipping performance analysis.
 
-[▶ Download Dashboard Demo](Demo/Commercial_Supply_Chain_Demo.mp4?raw=true)
+
+
+https://github.com/user-attachments/assets/c44416af-fef9-4736-b092-d2e55f549168
+
+
 
 
 ## Dashboard Preview
