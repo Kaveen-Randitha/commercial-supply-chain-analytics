@@ -5,6 +5,12 @@
 An interactive Power BI dashboard designed to analyze retail sales, regional performance, customer metrics, and shipping operations to support data-driven business decisions.
 
 **Dataset:** 9,800 records | 2015–2018 | Retail Sales & Supply Chain
+## Dashboard Demo Video
+
+Watch the dashboard demonstration to explore its interactive features, including dynamic filters, field parameters, custom tooltips, regional drill-through, page navigation, and shipping performance analysis.
+
+[▶ Watch Dashboard Demo](Demo/Commercial_Supply_Chain_Demo.mp4)
+
 
 ## Dashboard Preview
 
